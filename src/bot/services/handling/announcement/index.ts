@@ -1,2 +1,2 @@
-export * from './globalAnnouncement.service';
+export * from './announcement.service';
 
